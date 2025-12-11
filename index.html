@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chat-realtime</title>
+
+    <link rel="stylesheet" href="chat.css" >
+</head>
+<body>
+
+    <div class="container-box">
+          <nav>
+          <h1>
+              Chat-app
+          </h1>
+          </nav>
+          <div class="container">
+              <!-- <div class="message right">
+                  Ritu : hey
+              </div>
+              <div class="message left">
+                  Rohan : hey
+              </div> -->
+          </div>
+
+          <div class="send">
+            <form action="#" id="send-container" autocomplete="off">
+                <input type="text" name="nessageInp" id="messageInp" placeholder="Send a message" autocomplete="off">
+                <button class="btn" type="submit">Send</button>
+                
+            </form>
+          </div>
+    
+    </div>
+    
+
+    <script src="http://localhost:8000/socket.io/socket.io.js"></script>
+    <script src="client.js" ></script>
+</body>
+</html>

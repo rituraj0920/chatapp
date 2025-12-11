@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{ 
+    display: flex;
+
+    justify-content: center;
+    min-height: 50px;
+    height: 100vh;
+    background: linear-gradient(blue,black);
+    color: white;
+    flex-direction: row;
+}
+.container-box{
+ margin: 3vh;
+
+}
+
+nav{
+    text-align: center;
+}
+.container{
+
+
+    width: 90vw;
+    max-width: 1000px;
+    background:linear-gradient(to bottom,rgb(76, 76, 236),black);
+    height: 70vh;
+    margin-top: 5%;
+    overflow-y: auto;
+}
+
+.message{
+    background-color: antiquewhite;
+    width: 24%;
+    padding: 1vh;
+    margin: 2vh 1vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    color: black;
+}
+
+.left{
+    float:left;
+    clear:both;
+}
+.right{
+   float:right;
+    clear:both;
+}
+.newjoin{
+    background-color: rgb(243, 10, 231);
+    width: 50%;
+    float:right;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: bold;
+    clear:both;
+    margin-right:19vw ;
+}
+
+
+#send-container{
+   text-align: center;
+   width: 100%;
+
+}
+
+#send-container input{
+    width: 70%;
+    padding: 1vh;
+    outline: none;
+    border-radius: 8px;
+
+}
+#send-container button{
+    width: 20%;
+    padding: 1vh;
+ border-radius: 8px;
+ cursor: pointer;
+}
